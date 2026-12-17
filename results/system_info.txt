@@ -1,0 +1,13 @@
+=== Especificaciones del Entorno de Benchmark ===
+Fecha de ejecucion : 2026-12-17T17:18:35
+Python             : CPython 3.13.15
+Sistema Operativo  : Windows-11-10.0.22631-SP0
+Arquitectura       : AMD64
+Procesador         : Intel64 Family 6 Model 42 Stepping 7, GenuineIntel
+Nucleos logicos    : 4
+Semilla fija       : 42
+Repeticiones tiempo: 3
+Escenarios         : 100, 1,000, 10,000, 100,000, 1,000,000
+Metodologia        : gc.collect() antes de cada medicion; tiempo con time.perf_counter()
+                     en ms; memoria pico adicional con tracemalloc en ejecucion separada
+                     (excluye generacion de datos e impresion por consola).

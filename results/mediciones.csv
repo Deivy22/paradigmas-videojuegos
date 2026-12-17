@@ -1,0 +1,6 @@
+registros,partidas_validas,tiempo_imperativo_ms,tiempo_funcional_inmediato_ms,tiempo_funcional_perezoso_ms,memoria_imperativo_mb,memoria_funcional_inmediato_mb,memoria_funcional_perezoso_mb,equivalencia
+100,96,0.340,0.727,0.737,0.0011,0.0167,0.0020,Si
+1000,955,2.896,5.713,7.773,0.0011,0.1521,0.0020,Si
+10000,9508,25.603,59.997,72.127,0.0012,1.5213,0.0021,Si
+100000,95086,297.714,765.762,791.523,0.0012,15.1056,0.0021,Si
+1000000,950302,2912.617,8148.450,7417.054,0.0012,151.7666,0.0021,Si
